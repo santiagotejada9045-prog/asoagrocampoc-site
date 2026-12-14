@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>ASOAGROCAMPOC · Asociación Agroindustrial de Campesinos</title>
+<style>
+:root{--bg:#f7f6f1;--card:#fff;--tx:#17251d;--mu:#5d6b62;--pr:#1c5d36;--hd:#0f3320;--ac:#d4a017;--bd:#e2e5dc;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#0e1812;--card:#16251c;--tx:#e9f0ea;--mu:#9bb0a1;--pr:#6cc88a;--hd:#08150d;--bd:#26382d}}
+*{box-sizing:border-box}html{scroll-behavior:smooth}
+body{margin:0;font-family:system-ui,-apple-system,"Segoe UI",sans-serif;background:var(--bg);color:var(--tx);line-height:1.65}
+h1,h2,h3{font-family:Georgia,"Times New Roman",serif;line-height:1.2}
+nav{position:sticky;top:env(safe-area-inset-top,0px);z-index:9;background:var(--hd);display:flex;flex-wrap:wrap;gap:4px;align-items:center;padding:10px 18px}
+nav .lg{color:#fff;font-weight:700;letter-spacing:1.5px;margin-right:auto;font-family:Georgia,serif}
+nav .lg span{color:var(--ac)}
+nav button{background:none;border:0;color:#cfe3d5;padding:8px 13px;border-radius:99px;cursor:pointer;font:inherit;font-size:14px}
+nav button:hover{color:#fff}nav button.on{background:var(--ac);color:#1c1400;font-weight:600}
+.hero{background:radial-gradient(circle at 80% 20%,#2c8a53 0,transparent 45%),linear-gradient(135deg,var(--hd),#1c5d36);color:#fff;padding:80px 20px 90px}
+.wrap{max-width:1040px;margin:0 auto;padding:0 18px}
+.hero .wrap{padding:0}
+.hero small{color:var(--ac);letter-spacing:3px;font-weight:700;font-size:12px}
+.hero h1{font-size:clamp(2rem,5.5vw,3.6rem);margin:12px 0}
+.hero p{max-width:600px;font-size:1.1rem;opacity:.92}
+.btn{display:inline-block;border:0;cursor:pointer;font:inherit;font-weight:700;padding:12px 24px;border-radius:99px;margin:8px 10px 0 0;text-decoration:none}
+.b1{background:var(--ac);color:#1c1400}.b2{background:transparent;color:#fff;border:1.5px solid #ffffff88}
+main{padding:36px 0 60px}
+section{display:none}section.on{display:block}
+h2{font-size:clamp(1.6rem,3.5vw,2.2rem);color:var(--pr);margin:0 0 6px}
+h2+p.sub{color:var(--mu);margin:0 0 24px;max-width:700px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:16px}
+.card{background:var(--card);border:1px solid var(--bd);border-radius:16px;padding:20px;transition:.2s}
+.card:hover{transform:translateY(-4px);box-shadow:0 10px 24px #0000001a}
+.card .ic{font-size:28px}.card h3{margin:8px 0 6px;font-size:1.15rem}
+.card p,.card li{color:var(--mu);font-size:15px;margin:4px 0}
+.card ul{padding-left:18px;margin:6px 0}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:14px;margin:-50px auto 30px;max-width:1040px;padding:0 18px;position:relative}
+.stat{background:var(--card);border:1px solid var(--bd);border-bottom:4px solid var(--ac);border-radius:14px;padding:16px;text-align:center}
+.stat b{display:block;font-family:Georgia,serif;font-size:1.5rem;color:var(--pr)}.stat span{font-size:13px;color:var(--mu)}
+.steps{counter-reset:s;display:grid;gap:14px}
+.step{display:flex;gap:16px;background:var(--card);border:1px solid var(--bd);border-radius:16px;padding:18px}
+.step:before{counter-increment:s;content:counter(s);flex:none;width:42px;height:42px;border-radius:50%;background:var(--pr);color:#fff;display:grid;place-items:center;font-weight:700;font-family:Georgia,serif}
+.step h3{margin:0 0 4px;font-size:1.05rem}.step p{margin:0;color:var(--mu);font-size:15px}
+.tabs{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:18px}
+.tabs button{border:1px solid var(--bd);background:var(--card);color:var(--tx);padding:8px 16px;border-radius:99px;cursor:pointer;font:inherit;font-size:14px}
+.tabs button.on{background:var(--pr);color:#fff;border-color:var(--pr)}
+.pane{display:none}.pane.on{display:block}
+.person{display:flex;gap:14px;align-items:center}
+.av{flex:none;width:52px;height:52px;border-radius:50%;background:linear-gradient(135deg,var(--pr),var(--ac));color:#fff;display:grid;place-items:center;font-weight:700;font-family:Georgia,serif}
+.person small{color:var(--ac);font-weight:700;text-transform:uppercase;letter-spacing:1px;font-size:11px}
+.person b{display:block}
+.cta{background:linear-gradient(135deg,var(--hd),var(--pr));color:#fff;border-radius:20px;padding:34px;margin-top:30px}
+.cta h3{margin:0 0 8px;font-size:1.5rem}.cta p{opacity:.9;max-width:560px}
+.ct a{color:var(--pr);font-weight:600;text-decoration:none}
+footer{background:var(--hd);color:#a8c0b0;text-align:center;font-size:13px;padding:26px 18px}
+</style>
+</head>
+<body>
+<nav><div class="lg">ASOAGRO<span>CAMPOC</span></div>
+<button data-t="inicio" class="on">Inicio</button><button data-t="nosotros">Nosotros</button><button data-t="hacemos">Qué hacemos</button><button data-t="como">Cómo trabajamos</button><button data-t="equipo">Equipo</button><button data-t="contacto">Contacto</button></nav>
+<div class="hero" id="hero"><div class="wrap"><small>ASOCIACIÓN SIN ÁNIMO DE LUCRO · JAMUNDÍ, VALLE DEL CAUCA</small>
+<h1>Del campo al desarrollo de nuestra gente</h1>
+<p>Somos la Asociación Agroindustrial de Campesinos. Gestionamos y ejecutamos proyectos sociales, agroindustriales y ambientales que mejoran las condiciones de vida de las comunidades.</p>
+<button class="btn b1" data-go="hacemos">Conoce nuestro trabajo</button><button class="btn b2" data-go="contacto">Contáctanos</button></div></div>
+<div class="stats" id="stats"><div class="stat"><b>2025</b><span>Año de constitución</span></div><div class="stat"><b>50 años</b><span>De vigencia hasta 2075</span></div><div class="stat"><b>6</b><span>Líneas de acción</span></div><div class="stat"><b>Valle</b><span>Vigilada por la Gobernación</span></div></div>
+<main><div class="wrap">
+<section id="inicio" class="on"><h2>Una asociación para crecer juntos</h2><p class="sub">Trabajamos con comunidades rurales y urbanas, aliados públicos y privados, para convertir ideas en proyectos reales.</p>
+<div class="grid">
+<div class="card"><div class="ic">🌱</div><h3>Agroindustria</h3><p>Caña para panela, café y cacao: cultivo, transformación y comercialización.</p></div>
+<div class="card"><div class="ic">🤝</div><h3>Desarrollo social</h3><p>Proyectos con adulto mayor, población desplazada y niñez desprotegida.</p></div>
+<div class="card"><div class="ic">♻️</div><h3>Medio ambiente</h3><p>Manejo de residuos, reciclaje y capacitación ambiental.</p></div>
+<div class="card"><div class="ic">🏗️</div><h3>Infraestructura</h3><p>Vías, parques, canchas, vivienda y suministros de construcción.</p></div></div>
+<div class="cta"><h3>¿Quieres hacer parte?</h3><p>Si eres productor, aliado, institución o comunidad con una necesidad, hablemos.</p><button class="btn b1" data-go="contacto">Quiero contactarlos</button></div></section>
+<section id="nosotros"><h2>Quiénes somos</h2><p class="sub">Entidad privada sin ánimo de lucro, inscrita en la Cámara de Comercio de Cali.</p>
+<div class="grid"><div class="card"><h3>Misión</h3><p>Promover el desarrollo mediante servicios sociales a sectores públicos, privados y de economía mixta, siendo un centro de gestión y ejecución de acciones para el desarrollo integral de la sociedad.</p></div>
+<div class="card"><h3>Nuestra base</h3><ul><li>Razón social: Asociación Agroindustrial de Campesinos</li><li>Sigla: ASOAGROCAMPOC</li><li>NIT 901956437-6</li><li>Sede: Vereda Guachinte, Jamundí</li></ul></div>
+<div class="card"><h3>Transparencia</h3><ul><li>Constituida el 13 de marzo de 2025</li><li>Inscrita el 24 de abril de 2025</li><li>Registro renovado en 2026</li><li>Vigilancia: Gobernación del Valle</li><li>Revisor fiscal designado</li></ul></div></div></section>
+<section id="hacemos"><h2>Qué hacemos</h2><p class="sub">Seis líneas de acción para atender las necesidades del territorio.</p>
+<div class="tabs" id="tabs"><button class="on" data-p="p1">Agroindustria</button><button data-p="p2">Social y educación</button><button data-p="p3">Salud y deporte</button><button data-p="p4">Infraestructura</button><button data-p="p5">Ambiente</button><button data-p="p6">Transporte y turismo</button></div>
+<div class="pane on" id="p1"><div class="card"><h3>🌱 Agroindustria y agro</h3><ul><li>Cultivo de caña de azúcar para panela, café y su transformación.</li><li>Cacao para producir chocolate.</li><li>Comercialización de productos agrícolas, pecuarios y avícolas.</li><li>Proyectos agropecuarios, avícolas y piscícolas.</li><li>Administración de trabajo asociado y fomento empresarial.</li></ul></div></div>
+<div class="pane" id="p2"><div class="card"><h3>🤝 Desarrollo social y educación</h3><ul><li>Proyectos sociales, ecológicos y culturales.</li><li>Atención a adulto mayor, desplazados y niños desprotegidos.</li><li>Programas educativos, material didáctico y de aseo.</li><li>Apoyo jurídico, psicológico y participación ciudadana.</li><li>Foros, talleres, seminarios y generación de empleo.</li></ul></div></div>
+<div class="pane" id="p3"><div class="card"><h3>⚕️ Salud, deporte y cultura</h3><ul><li>Suministros hospitalarios, quirúrgicos y de aseo.</li><li>Promoción y prevención de la enfermedad, campañas y talleres.</li><li>Programas de deporte, recreación y cultura.</li><li>Investigación científica y tecnológica.</li></ul></div></div>
+<div class="pane" id="p4"><div class="card"><h3>🏗️ Vivienda e infraestructura</h3><ul><li>Proyectos y mejoramiento de vivienda.</li><li>Parques infantiles, canchas deportivas y su mantenimiento.</li><li>Mantenimiento de vías y carreteras, corte de pastos.</li><li>Obras civiles, acueducto y alcantarillado.</li><li>Materiales de construcción: ladrillos, arena, grava, cemento, hierro, tejas y más.</li></ul></div></div>
+<div class="pane" id="p5"><div class="card"><h3>♻️ Medio ambiente</h3><ul><li>Proyectos ambientales y plantas ornamentales.</li><li>Capacitación en legislación y manejo de residuos sólidos, domiciliarios, industriales y hospitalarios.</li><li>Reciclaje y comercialización de materiales.</li></ul></div></div>
+<div class="pane" id="p6"><div class="card"><h3>🚌 Transporte y turismo</h3><ul><li>Servicio de transporte empresarial.</li><li>Promoción del turismo.</li><li>Compra, venta y permuta de vehículos.</li></ul></div></div></section>
+<section id="como"><h2>Cómo ejecutamos nuestras acciones</h2><p class="sub">Un proceso ordenado, con control y rendición de cuentas.</p>
+<div class="steps">
+<div class="step"><div><h3>Identificamos la necesidad</h3><p>Escuchamos a comunidades y aliados y proponemos nuevos proyectos de servicio o inversión.</p></div></div>
+<div class="step"><div><h3>Diseñamos y evaluamos</h3><p>Elaboramos los proyectos con estudios de factibilidad antes de comprometer recursos.</p></div></div>
+<div class="step"><div><h3>Gestionamos alianzas</h3><p>Buscamos apoyo ante entidades oficiales y privadas, nacionales o extranjeras.</p></div></div>
+<div class="step"><div><h3>Aprobamos con gobierno interno</h3><p>Los contratos de mayor cuantía requieren autorización previa de la junta directiva.</p></div></div>
+<div class="step"><div><h3>Ejecutamos con control</h3><p>Los recursos se usan según el presupuesto anual, con desembolsos firmados conjuntamente y pólizas de manejo.</p></div></div>
+<div class="step"><div><h3>Informamos resultados</h3><p>Presentamos informes mensuales a la junta y la información financiera a la asamblea general.</p></div></div></div></section>
+<section id="equipo"><h2>Quiénes nos dirigen</h2><p class="sub">Un equipo de dirección y gobierno designado en la constitución de la asociación.</p>
+<h3>Representación legal</h3><div class="grid">
+<div class="card person"><div class="av">JM</div><div><small>Director Ejecutivo</small><b>José Felipe Mina Possu</b></div></div>
+<div class="card person"><div class="av">HM</div><div><small>Director Ejecutivo suplente</small><b>Hernando Mina Posu</b></div></div>
+<div class="card person"><div class="av">JO</div><div><small>Revisor fiscal</small><b>Jesús Antonio Oviedo Palomino</b></div></div></div>
+<h3>Junta directiva</h3><div class="grid"><div class="card"><small>Principales</small><ul><li>Diana Mireya Rojas Zambrano</li><li>Rafael Pompilio Daza Hoyos</li><li>Jennifer Samboni Añasco</li><li>Irene Obregón Sandra</li><li>Jorge Humberto Hernández</li></ul></div>
+<div class="card"><small>Suplentes</small><ul><li>Carmenza González</li><li>Eddia Dilia Erazo Narváez</li><li>Buenaventura Lemos Caravalí</li><li>José Luis Mina Vásquez</li></ul></div></div></section>
+<section id="contacto"><h2>Contáctanos</h2><p class="sub">Cuéntanos tu necesidad o propuesta. Con gusto te atenderemos.</p>
+<div class="grid ct">
+<div class="card"><div class="ic">📞</div><h3>Teléfono / WhatsApp</h3><p><a href="https://wa.me/573168423917">316 842 3917</a></p></div>
+<div class="card"><div class="ic">✉️</div><h3>Correo</h3><p><a href="mailto:pipemina@outlook.com">pipemina@outlook.com</a></p></div>
+<div class="card"><div class="ic">📍</div><h3>Ubicación</h3><p>Vereda Guachinte, Jamundí, Valle del Cauca, Colombia.</p></div></div>
+<div class="cta"><h3>Trabajemos juntos</h3><p>Escríbenos por WhatsApp o correo y cuéntanos cómo podemos apoyarte.</p><a class="btn b1" href="https://wa.me/573168423917">Escribir por WhatsApp</a></div></section>
+</div></main>
+<footer>© 2026 ASOAGROCAMPOC · Asociación Agroindustrial de Campesinos · NIT 901956437-6 · Jamundí, Valle del Cauca</footer>
+<script>
+const bs=document.querySelectorAll('nav button'),ss=document.querySelectorAll('section');
+function go(t){bs.forEach(b=>b.classList.toggle('on',b.dataset.t===t));ss.forEach(s=>s.classList.toggle('on',s.id===t));
+const home=t==='inicio';document.getElementById('hero').style.display=home?'':'none';document.getElementById('stats').style.display=home?'':'none';window.scrollTo({top:0})}
+bs.forEach(b=>b.onclick=()=>{location.hash=b.dataset.t});
+document.querySelectorAll('[data-go]').forEach(b=>b.onclick=()=>{location.hash=b.dataset.go});
+document.querySelectorAll('#tabs button').forEach(b=>b.onclick=()=>{document.querySelectorAll('#tabs button').forEach(x=>x.classList.toggle('on',x===b));document.querySelectorAll('.pane').forEach(p=>p.classList.toggle('on',p.id===b.dataset.p))});
+function h(){const t=location.hash.slice(1);go(document.getElementById(t)&&t!=='hero'&&t!=='stats'?t:'inicio')}
+addEventListener('hashchange',h);h();
+</script></body></html>
